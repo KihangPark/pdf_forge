@@ -1,0 +1,23 @@
+# Virtual Environment
+test_env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Local editor settings
+.claude/
+.vscode/
+.idea/
+
+# Assets (Data, Samples, and Personal files)
+assets/
+poe/
+*.pdf
